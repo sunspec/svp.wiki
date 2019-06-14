@@ -36,6 +36,6 @@ To add the two directory you can use to command:
 As you can the two directory path are split by `;`.
 
 # Open a cmd window
-To open the cmd window, go to the research bar and type «cmd» and it should be the first one. If you are using Windows PowerShell, instead of opening a new cmd window, just type cmd in your Windows PowerShell session.
+To open the cmd window, go to the research bar and type `cmd` and it should be the first one. If you are using Windows PowerShell, instead of opening a new cmd window, just type `cmd` in your Windows PowerShell session.
 
 
